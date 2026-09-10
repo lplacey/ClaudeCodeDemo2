@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Retro Gunner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="game-container">
+  <canvas id="game-canvas"></canvas>
+
+  <div id="hud" class="hidden">
+    <div id="health-bar"><div id="health-fill"></div></div>
+    <div id="score-text">Score: 0</div>
+    <div id="enemies-text">Enemies: 0</div>
+    <div id="level-text">Level 1</div>
+  </div>
+
+  <div id="menu-screen" class="overlay">
+    <h1>RETRO GUNNER</h1>
+    <p class="subtitle">Top-Down Shooter</p>
+    <button id="play-btn">PLAY</button>
+    <div class="instructions">
+      <p>ARROW KEYS to move</p>
+      <p>MOUSE to aim &amp; CLICK to shoot</p>
+      <p>Survive the waves. Clear every level.</p>
+    </div>
+  </div>
+
+  <div id="transition-screen" class="overlay hidden">
+    <h2 id="transition-text">LEVEL 2 INCOMING</h2>
+  </div>
+
+  <div id="gameover-screen" class="overlay hidden">
+    <h1 id="gameover-title">GAME OVER</h1>
+    <p id="final-score">Score: 0</p>
+    <button id="retry-btn">RETRY</button>
+    <button id="menu-btn">MENU</button>
+  </div>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/input.js"></script>
+<script src="js/entities/particle.js"></script>
+<script src="js/entities/bullet.js"></script>
+<script src="js/entities/player.js"></script>
+<script src="js/entities/enemy.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
